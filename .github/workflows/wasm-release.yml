@@ -1,5 +1,7 @@
 name: WASM / Qt 6.6.0
 on:
+  workflow_dispatch:
+
   push:
     branches:
       - '**'
